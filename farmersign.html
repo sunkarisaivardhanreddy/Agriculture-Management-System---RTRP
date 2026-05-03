@@ -1,0 +1,112 @@
+<html>
+<head>
+    <title>Agriculture Management System</title> 
+    <style>
+body{
+    background:linear-gradient(rgba(52,45,113,1),rgba(255,255,255,1));
+}
+#header{
+    height: 200px;
+    width:100%;
+    font-size: 35px;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    display: flex;
+}
+h1{
+    margin-left: 200px;
+    color: aliceblue;
+}
+ul li{
+    display: inline-block;
+    width: 300px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+}
+#body{
+    height: 100px;
+    width: 100%;
+}
+#box{
+    height: 500px;
+    width: 500px;
+    border: 3px solid white;
+    margin-top: 50px;
+    border-radius: 15px;
+}
+th{
+    color: aliceblue;
+}
+#footer{
+    height: 100px;
+    width: 100%;
+    }
+</style>
+</head>
+<body>
+<div id="header">
+ <div id="logo">
+    <img src="logo.jpg" height="200" width="200">
+    <h1>Agriculture Management System</h1>
+ </div>
+<div id="links">
+<ul>
+        <li><a href="index.html">Home</a></li>
+            <li><a href="administator.html">Administator</a></li>
+            <li><a href="farmer.html">Farmer</a></li>
+</ul>
+</div>
+</div>
+<div id="body">
+<center>>
+    <div id="box">
+        <table>
+            <h2 style="color: aliceblue;">Farmer signup</h2>
+            <tr>
+                <th><h2>username:</h2></th>
+                <td><input type="text"name="username"></td>
+            </tr>
+            <tr>
+                <th><h2>password:</h2></th>
+                <td><input type="password"name="password"></td>
+            </tr>
+            <tr> 
+                <th><h2>name:</h2></th>
+                <td><input type="text"name="name"</td>
+            </tr>
+            <tr>
+                <th><h2>mobile number:</h2></th> 
+                <td><input type="number"name:"mobile number"></td>
+            </tr>
+            <tr>
+                <th><h2>email:</h2></th>
+                <td><input type="text"email:"email"</td>
+            </tr>
+            <tr>
+                <td></td>
+            </tr>
+            <tr>
+                <th></th>
+                <td><input type="submit"value="signup">
+                <input type="reset"value="reset">
+            </td>
+        </tr>
+        <tr>
+            <th></th>
+            <td style="color: aliceblue;">Account Exist?<a href="farmer.html"> login</a></td>
+        </tr>
+        </table>
+    </div>
+    <div id="footer">
+            <h1 style="color: black;"><h1>&copy All rights reserved agriculture management system 2024</h1>
+    </div>
+</center>
+</div>
+</body>
+</html>
